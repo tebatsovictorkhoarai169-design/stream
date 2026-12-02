@@ -1,0 +1,69 @@
+/* STREAM global stylesheet - warm burgundy + gold theme. */
+.root {
+    -fx-background-color: #211317;
+}
+
+.stream-scroll,
+.stream-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-padding: 0;
+    -fx-background-insets: 0;
+}
+
+.stream-scroll .corner {
+    -fx-background-color: transparent;
+}
+
+.stream-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 10;
+    -fx-padding: 0;
+}
+
+.stream-scroll .scroll-bar .track,
+.stream-scroll .scroll-bar .track-background {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.stream-scroll .scroll-bar .thumb {
+    -fx-background-color: rgba(240, 182, 79, 0.55);
+    -fx-background-radius: 6;
+    -fx-background-insets: 2;
+}
+
+.stream-scroll .scroll-bar .thumb:hover {
+    -fx-background-color: rgba(255, 213, 161, 0.92);
+}
+
+.stream-scroll .scroll-bar .increment-button,
+.stream-scroll .scroll-bar .decrement-button {
+    -fx-pref-height: 0;
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.stream-scroll .scroll-bar .increment-arrow,
+.stream-scroll .scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+.stream-search {
+    -fx-background-color: transparent;
+    -fx-text-fill: #F8F2EF;
+    -fx-prompt-text-fill: rgba(196, 181, 180, 0.65);
+    -fx-highlight-fill: #F0B64F;
+    -fx-highlight-text-fill: #17110F;
+    -fx-font-size: 14px;
+    -fx-padding: 6 8 6 2;
+    -fx-background-insets: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.stream-search:focused {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}

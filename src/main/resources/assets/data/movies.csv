@@ -1,0 +1,52 @@
+# STREAM catalog  -  category|title|year|rating|minutes|youtubeId|featured|synopsis
+# Run the app with the program argument  --verify  to check every youtubeId is live and embeddable.
+
+# ---------------- ACTION ----------------
+Action|The Dark Knight|2008|PG-13|152|EXeTwQWrcwY|false|Batman, Gordon and Harvey Dent squeeze Gotham's mob until a chaos-loving Joker turns the whole city into his playground.
+Action|Mad Max: Fury Road|2015|R|120|hEJnMQG9ev8|false|Furiosa and Max flee a tyrant warlord across the wasteland in one long, engine-roaring chase.
+Action|Top Gun: Maverick|2022|PG-13|130|qSqVVswa420|true|Thirty years on, Maverick returns to train a new generation of elite pilots for a mission that seems impossible.
+Action|Avengers: Endgame|2019|PG-13|181|TcMBFSGVi1c|false|The surviving Avengers assemble one last time to undo the damage Thanos has done to the universe.
+Action|Black Panther|2018|PG-13|134|xjDjIWPwcPU|false|T'Challa comes home to Wakanda to claim the throne, only to face a rival who threatens its secrets and its people.
+Action|Mission: Impossible - Fallout|2018|PG-13|147|wb49-oV0F78|false|Ethan Hunt's team races to stop a plutonium deal gone wrong while his past choices close in.
+Action|Spider-Man: No Way Home|2021|PG-13|148|JfVOs4VSpmA|false|With his identity exposed, Peter Parker begs for a spell that goes wrong and cracks open the multiverse.
+Action|The Batman|2022|PG-13|176|mqqft2x_Aa4|false|In his second year as Gotham's vigilante, Batman hunts a killer who leaves riddles for the city's elite.
+
+# ---------------- SCI-FI ----------------
+Sci-Fi|Inception|2010|PG-13|148|YoHD9XEInc0|false|A thief who steals secrets from dreams is offered one last job: planting an idea inside a target's mind.
+Sci-Fi|Interstellar|2014|PG-13|169|zSWdZVtXT7E|false|With Earth dying, a former pilot leads a crew through a wormhole to find humanity a new home.
+Sci-Fi|Dune|2021|PG-13|155|n9xhJrPXop4|true|Paul Atreides travels to the desert planet Arrakis, where the most precious substance in the universe is mined.
+Sci-Fi|Blade Runner 2049|2017|R|164|gCcx85zbxz4|false|A new replicant hunter uncovers a long-buried secret that could throw what is left of society into chaos.
+Sci-Fi|The Matrix|1999|R|136|vKQi3bBA1y8|false|A hacker learns that everyday life is a simulation and joins a rebellion against the machines behind it.
+Sci-Fi|Arrival|2016|PG-13|116|tFMo3UJ4B4g|false|When twelve mysterious ships land on Earth, a linguist is recruited to find out what their visitors want.
+Sci-Fi|Edge of Tomorrow|2014|PG-13|113|vw61gCe2oqI|false|A soldier caught in a time loop relives the same brutal battle over and over, getting a little better each time.
+Sci-Fi|The Martian|2015|PG-13|144|ej3ioOneTy8|false|Stranded alone on Mars, an astronaut uses science and stubborn humour to stay alive until rescue.
+
+# ---------------- COMEDY ----------------
+Comedy|Deadpool|2016|R|108|ONHBaC-pfsk|true|A wisecracking mercenary hunts the man who ruined his life, breaking the fourth wall at every turn.
+Comedy|Barbie|2023|PG-13|114|pBk4NYhWNMM|false|Barbie leaves perfect Barbieland for the real world and discovers what it means to be human.
+Comedy|Free Guy|2021|PG-13|115|X2m-08cOAbc|false|A background character in an open-world video game realises he is in one and decides to become the hero.
+Comedy|Jumanji: Welcome to the Jungle|2017|PG-13|119|2QKg5SZ_35I|false|Four teenagers are pulled into a video game and become the avatars they picked, strengths, weaknesses and all.
+Comedy|Knives Out|2019|PG-13|130|xi-1NchUqMA|false|A famous detective investigates the death of a crime novelist whose entire family had a motive.
+Comedy|Game Night|2018|R|100|qmxMAdV6s4U|false|A competitive couple's weekly game night turns into a real kidnapping mystery they treat like another game.
+Comedy|The Grand Budapest Hotel|2014|R|99|1Fg5iWmQjwk|false|A legendary concierge and his loyal lobby boy get tangled up in a stolen painting and a family feud.
+Comedy|Crazy Rich Asians|2018|PG-13|120|ZQ-YX-5bAs0|false|A New Yorker flies to Singapore to meet her boyfriend's family and learns just how wealthy they are.
+
+# ---------------- ANIMATION ----------------
+Animation|Spider-Man: Into the Spider-Verse|2018|PG|117|g4Hbz2jLxvQ|true|Miles Morales becomes Spider-Man and meets other versions of the hero from parallel dimensions.
+Animation|Coco|2017|PG|105|Rvr68u6k5sI|false|A music-loving boy crosses into the Land of the Dead to uncover the story behind his family's ban on music.
+Animation|Inside Out|2015|PG|95|seMwpP0yeu4|false|The emotions inside a young girl's head struggle to guide her through a big move to a new city.
+Animation|Up|2009|PG|96|ORFWdXl_zJ4|false|An elderly widower ties thousands of balloons to his house and sets off on an adventure he promised long ago.
+Animation|Frozen|2013|PG|102|TbQm5doF_Uc|false|A fearless princess sets out with a mountain man and a snowman to find her sister, whose icy powers froze the kingdom.
+Animation|Moana|2016|PG|107|LKFuXETZUsI|false|A navigator sails across the ocean with a demigod to save her island and return a stolen heart to a goddess.
+Animation|Toy Story 4|2019|G|100|wmiIUN-7qhE|false|Woody, Buzz and the gang go on a road trip to find a handmade toy who thinks he is just trash.
+Animation|Encanto|2021|PG|102|CaimKeDcudo|false|The only Madrigal without magic may be the one who has to save her extraordinary family's enchanted home.
+
+# ---------------- HORROR ----------------
+Horror|A Quiet Place|2018|PG-13|90|WR7cc5t7tv8|true|A family lives in silence on a farm because creatures that hunt by sound have taken over the world.
+Horror|Get Out|2017|R|104|DzfpyUB60YY|false|A young photographer visits his girlfriend's family estate and slowly realises something is deeply wrong.
+Horror|Hereditary|2018|R|127|V6wWKNij_1M|false|After the family matriarch dies, a grieving household begins to unravel secrets about its ancestry.
+Horror|The Conjuring|2013|R|112|k10ETZ41q5o|false|Paranormal investigators help a family terrorised by a dark presence in their remote farmhouse.
+Horror|It|2017|R|135|FnCdOQsX5kc|false|A group of outcast kids band together to face a shape-shifting evil that preys on their town every generation.
+Horror|Smile|2022|R|115|BcDK7lkzzsU|false|After a patient dies in front of her, a psychiatrist is haunted by a terrifying, ever-present smile.
+Horror|Insidious|2010|PG-13|103|zuZnRUcoWos|false|A family tries to save their comatose son, whose spirit has wandered into a dark realm.
+Horror|Us|2019|R|116|6CKcqIahedc|false|A family beach trip turns into a nightmare when menacing doubles of themselves show up at the door.

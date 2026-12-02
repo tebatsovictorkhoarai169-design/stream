@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>STREAM player</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+  #player { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+</style>
+<script>
+  // State object that the JavaFX PlayerController polls through streamState().
+  var S = { ready: false, state: -2, time: 0, dur: 0, vol: 80, muted: false, err: '' };
+  var P = null;
+  var m = /[?&]v=([A-Za-z0-9_-]+)/.exec(location.search);
+  var VID = m ? m[1] : '';
+
+  function onYouTubeIframeAPIReady() {
+    try {
+      P = new YT.Player('player', {
+        width: '100%', height: '100%', videoId: VID,
+        playerVars: { autoplay: 1, controls: 0, disablekb: 1, fs: 0, rel: 0, modestbranding: 1,
+                      iv_load_policy: 3, playsinline: 1, enablejsapi: 1, origin: location.origin },
+        events: {
+          onReady: function (e) { S.ready = true; try { e.target.playVideo(); } catch (x) {} },
+          onStateChange: function (e) { S.state = e.data; },
+          onError: function (e) { S.err = 'YT' + e.data; }
+        }
+      });
+    } catch (x) { S.err = 'JS:' + x; }
+  }
+
+  // ---- commands called from Java -------------------------------------------------------
+  function streamPlay()      { if (P && S.ready) P.playVideo(); }
+  function streamPause()     { if (P && S.ready) P.pauseVideo(); }
+  function streamSeek(t)     { if (P && S.ready) P.seekTo(t, true); }
+  function streamVolume(v)   { if (P && S.ready) P.setVolume(v); }
+  function streamMute(on)    { if (P && S.ready) { if (on) P.mute(); else P.unMute(); } }
+
+  // ---- snapshot read by Java every 250 ms: ready|state|time|duration|volume|muted|error ---
+  function streamState() {
+    if (P && S.ready) {
+      try { S.time = P.getCurrentTime(); S.dur = P.getDuration(); S.vol = P.getVolume(); S.muted = P.isMuted(); } catch (x) {}
+    }
+    return [S.ready ? 1 : 0, S.state, S.time, S.dur, S.vol, S.muted ? 1 : 0, S.err].join('|');
+  }
+</script>
+</head>
+<body>
+<div id="player"></div>
+<script src="https://www.youtube.com/iframe_api" onerror="S.err='NET'"></script>
+</body>
+</html>
